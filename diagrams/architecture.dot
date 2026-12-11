@@ -1,0 +1,10 @@
+digraph Navi { graph [rankdir=TB,bgcolor="white",pad=.25,nodesep=.35,ranksep=.45]; node [shape=box,style="rounded,filled",fillcolor="#eef5f8",color="#32647a",fontname="DejaVu Sans",fontsize=12]; edge [color="#536b7d",fontname="DejaVu Sans",fontsize=10];
+ raw [label="Uploaded PortWatch daily export"];
+ clean [label="prepare_activity.py\nValidate • aggregate • lag features"];
+ train [label="Traffic + aggregate import training\nChronological validation and testing\nRandom Forest vs 4-week mean"];
+ out [label="data/activity_forecasts.json\ndata/hybrid_outlook.json\nmodels/*.joblib • results/*.csv • graphs"];
+ docs [label="Dated reference tables\nBPS • cargo • freight • fuel • weather"];
+ app [label="Local Python HTTP server (app.py)\nactual_data.py • engine.py"];
+ api [label="Optional public APIs\nOpen-Meteo • Frankfurter"];
+ ui [label="HTML / CSS / JavaScript dashboard\nPort traffic • freight • screening • ranking"];
+ raw -> clean -> train -> out -> app; docs -> app; api -> app [label="network if available"]; app -> ui [dir=both,label="JSON + static assets"]; }

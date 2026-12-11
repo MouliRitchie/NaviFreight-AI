@@ -1,0 +1,3 @@
+"""Verified administrative port directory; coordinates are approximate port-area references, not navigation coordinates."""
+SOURCE='https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2286968&lang=2&reg=48'
+PORTS=[('kolkata','Syama Prasad Mookerjee (Kolkata)','West Bengal'),('paradip','Paradip','Odisha'),('vizag','Visakhapatnam','Andhra Pradesh'),('chennai','Chennai','Tamil Nadu'),('kamarajar','Kamarajar (Ennore)','Tamil Nadu'),('voc','V.O. Chidambaranar','Tamil Nadu'),('cochin','Cochin','Kerala'),('mangalore','New Mangalore','Karnataka'),('mormugao','Mormugao','Goa'),('mumbai','Mumbai','Maharashtra'),('jnpa','Jawaharlal Nehru','Maharashtra'),('kandla','Deendayal (Kandla)','Gujarat')]

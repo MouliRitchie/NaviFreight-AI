@@ -1,0 +1,18 @@
+# Local environments / secrets / private support records
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.env.*
+*.sqlite3*
+# Data and derived artefacts: review licences before explicitly adding any.
+/datasets/raw/
+/datasets/source_only/
+/data/
+/models/
+/graphs/
+/results/
+/screenshots/
+/documentation/
+/notebooks/*.ipynb
